@@ -4,32 +4,32 @@
     "net10.0": {
       "AWSSDK.ECS": {
         "type": "Direct",
-        "requested": "[4.0.24.3, )",
-        "resolved": "4.0.24.3",
-        "contentHash": "GAeyPeAO6Z4IwvmUSN1XEXuRW/YJvi/1XarGWjKJKvFIDy7dMxg64mmKuIUk4FdtEs0YFOgyu4f5qC5k2Ga4EQ==",
+        "requested": "[4.1.101.1, )",
+        "resolved": "4.1.101.1",
+        "contentHash": "K11L0wvplb9oPqBebVB1Codxgl92isZLZPvOtJvxWSTstxKgBSzrV3G8NcQwGx+zGoYq/FIDrPP1Ti2MPii8pQ==",
         "dependencies": {
-          "AWSSDK.Core": "[4.0.9.4, 5.0.0)"
+          "AWSSDK.Core": "[4.1.100.2, 5.0.0)"
         }
       },
       "AWSSDK.Extensions.NETCore.Setup": {
         "type": "Direct",
-        "requested": "[4.0.4.9, )",
-        "resolved": "4.0.4.9",
-        "contentHash": "n84XqXvxg0FNVUL62dnOqaB6+LrXMxIf52Nx+mAWnDJKaPO/Gf54fjUyuHRa7HSu5M+gNQIwtjerc1cpHAcfMg==",
+        "requested": "[4.1.100.1, )",
+        "resolved": "4.1.100.1",
+        "contentHash": "yt+0rsNDOkWFp0WaI0741mIR1vhZwMlWqAKNXu3AIxDo4dqH6ThOeslXBmZW1JGEUxGNRXRTv6fMrnptOLpRlA==",
         "dependencies": {
-          "AWSSDK.Core": "4.0.9.4",
+          "AWSSDK.Core": "4.1.100.2",
           "Microsoft.Extensions.Configuration.Abstractions": "2.0.0",
-          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.0",
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "10.0.0",
           "Microsoft.Extensions.Logging.Abstractions": "2.0.0"
         }
       },
       "AWSSDK.S3": {
         "type": "Direct",
-        "requested": "[4.0.25, )",
-        "resolved": "4.0.25",
-        "contentHash": "mtuFzPmVzngGImx/v5bIzmE1zOR1yaECKRP3G54OtKIx9BrNFlrYk6KHUiKdAmEiF5UIz266YsE8lShb3wlTSA==",
+        "requested": "[4.1.100.3, )",
+        "resolved": "4.1.100.3",
+        "contentHash": "ZfZ+0VtKJdUB2FR9xDuiRBJXnTOhbtdwUNUCTNxainIWvirQ60Zgq32KKOzDUhhIvfB0p2QZuNwMuL2viewfPw==",
         "dependencies": {
-          "AWSSDK.Core": "[4.0.9.4, 5.0.0)"
+          "AWSSDK.Core": "[4.1.100.4, 5.0.0)"
         }
       },
       "Be.Vlaanderen.Basisregisters.Aws.DistributedMutex": {
@@ -334,8 +334,12 @@
       },
       "AWSSDK.Core": {
         "type": "Transitive",
-        "resolved": "4.0.9.4",
-        "contentHash": "bpxzv4e0WjOVmKiYkjkNWeKvwyzoIVFS+u5zYnsryM2qTyhkfeLGQ4LPqDo+m/7OIJlGWr6V9zkc3V9bb0QmYg=="
+        "resolved": "4.1.100.4",
+        "contentHash": "JeI/90vYLjf0lAZoV6ye6PBvrWCdSNwwngXisiP7CkxRxhuTluKvTaf0AHJFPZBm6vdWOVNpx8rgo/8O0ZqTqg==",
+        "dependencies": {
+          "AWSSDK.Extensions.Numerics": "[4.1.100, 5.0.0)",
+          "System.IO.Hashing": "11.0.0"
+        }
       },
       "AWSSDK.DynamoDBv2": {
         "type": "Transitive",
@@ -344,6 +348,11 @@
         "dependencies": {
           "AWSSDK.Core": "[4.0.7.4, 5.0.0)"
         }
+      },
+      "AWSSDK.Extensions.Numerics": {
+        "type": "Transitive",
+        "resolved": "4.1.100",
+        "contentHash": "NrBfkUSdDNYI3HmFqPiK0RDVbEnTaXiu29JIPUCqftLhLxaFAy1DaZCzSMQeMSYPI22u+C6mUW6GVOSp7L+lRA=="
       },
       "AWSSDK.SQS": {
         "type": "Transitive",
@@ -1346,6 +1355,11 @@
           "Microsoft.IdentityModel.Tokens": "8.16.0"
         }
       },
+      "System.IO.Hashing": {
+        "type": "Transitive",
+        "resolved": "11.0.0",
+        "contentHash": "U+Bv2qCYt6eONi+arSP0QIp4uTO6os6uceBsqiAwruZ+Wo2HrRhO/0tj38M9URJtS+4DhAtT3ka2TGNFYsnhyQ=="
+      },
       "System.Security.Cryptography.Pkcs": {
         "type": "Transitive",
         "resolved": "9.0.13",
@@ -1364,7 +1378,7 @@
       "grb": {
         "type": "Project",
         "dependencies": {
-          "AWSSDK.SimpleNotificationService": "[4.0.3.6, )",
+          "AWSSDK.SimpleNotificationService": "[4.1.100.1, )",
           "Autofac": "[9.2.0, )",
           "Be.Vlaanderen.Basisregisters.Shaperon": "[11.1.0, )",
           "Microsoft.EntityFrameworkCore.SqlServer": "[10.0.9, )",
@@ -1389,11 +1403,11 @@
       },
       "AWSSDK.SimpleNotificationService": {
         "type": "CentralTransitive",
-        "requested": "[4.0.3.6, )",
-        "resolved": "4.0.3.6",
-        "contentHash": "yeyK50d87lII0iTXfdkszDxhC7a3+qeWxsW7FFpY5X5M+3imvw/1EXGomYIUjfKYKSEmFaBglZMW8M+5kwKkRQ==",
+        "requested": "[4.1.100.1, )",
+        "resolved": "4.1.100.1",
+        "contentHash": "563TOgRWVRzp4yzgSQMWq1/N49H5Vh98hytj6g/EKZuoDRGnFrcSMRcCR0FvkrrN9aL1oWcu/Z9foDOhcuaN6A==",
         "dependencies": {
-          "AWSSDK.Core": "[4.0.9.4, 5.0.0)"
+          "AWSSDK.Core": "[4.1.100.2, 5.0.0)"
         }
       },
       "Be.Vlaanderen.Basisregisters.Api": {
